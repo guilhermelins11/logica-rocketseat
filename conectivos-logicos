@@ -1,0 +1,77 @@
+1° - p = Eu estudei  q = fiz todos os exercicios.
+           p	            q	         p ∧ q
+           V	            V	           V            
+           V	            F	           F
+           F	            V	           F
+           F	           F	           F
+
+2° - p = Eu vou ao Cinema  q = Fico em casa assistindo séries
+           p	            q	         p ∨ q
+           V	            V	           V            
+           V	            F	           V            
+           F	            V	           V            
+           F	           F	           F
+
+3° - p = Acordar Cedo  q = Conseguirei pegar o onibus
+           p	            q	         p → q
+           V	            V	           V            
+           V	            F	           F            
+           F	            V	           V            
+           F	           F	           V            
+
+4° - p = Estudar muito  q = Passarei na prova  r = Ganharei um presente
+           p	            q	            r	         q ∧ r	     p → (q ∧ r)
+           V	            V	           V	           V             V            
+           V	            V	           F	           F             F
+           V	            F	           V	           F	           F
+           V	            F	           F	           F	           F
+           F	            V	           V	           V             V            
+           F	            V	           F	           F	           V            
+           F	            F	           V	           F	           V            
+           F	            F	           F	           F	           V            
+
+5° - p = Jogar Videogame  q = Estudar lógica de programação
+           p	            q	         p ∨ q
+           V	            V	           V            
+           V	            F	           V            
+           F	            V	           V            
+           F	            F	           F
+
+6° - p = Comi pizza  q = Tomei Refrigerante 
+           p	            q	         p ∨ q
+           V	            V	           V            
+           V	            F	           F
+           F	            V	           F
+           F	            F	           F
+
+7° - p = Eu tiver dinheiro  q = Viajarei nas férias
+           p	            q	         p → q
+           V	            V	           V            
+           V	            F	           F
+           F	            V	           V            
+           F	            F	           V 
+
+8° - p = Eu lerei o livro  q = Terminar meu trabalho
+           p	            q	         p ↔ q
+           V	            V	           V            
+           V	            F	           F
+           F	            V	           F
+           F	            F	           V    
+
+9° - p = Estiver Sol  q = Irei á praia  r = Irei ao parque
+           p	            q	            r	         q ∨ r	      p → (q ∨ r)
+           V	            V	           V	           V             V            
+           V	            V	           F	           V             V            
+           V	            F	           V	           V             V            
+           V	            F	           F	           F	           F
+           F	            V	           V	           V             V            
+           F	            V	           F	           V             V            
+           F	            F	           V	           V             V            
+           F	            F	           F	           F	           V            
+
+10° - p = Eu farei o bolo  q = Comprar ingredientes
+           p	            q	         p ↔ q
+           V	            V	           V            
+           V	            F	           F
+           F	            V	           F
+           F	            F	           V            
