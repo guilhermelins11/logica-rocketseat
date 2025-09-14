@@ -1,0 +1,85 @@
+## Imprimir um número em tela
+Início
+  Escreva("Digite um número:")
+  Leia num
+  Escreva("Você digitou:", num)
+Fim
+​
+## Somar dois números
+Início
+  Leia num1
+  Leia num2
+  soma ← num1 + num2
+  Escreva("Resultado:", soma)
+Fim
+​
+## Contar de 1 até 10 usando loop
+Início
+  i ← 1
+  Enquanto i ≤ 10
+    Escreva(i)
+    i ← i + 1
+Fim
+
+## Verificar se o número é par ou ímpar
+Início
+  Leia num
+  Se num % 2 = 0 então
+    Escreva("Par")
+  Senão
+    Escreva("Ímpar")
+Fim
+​
+## Verificar se número é positivo, negativo ou zero
+Início
+  Leia num
+  Se num > 0 então
+    Escreva("Positivo")
+  Senão Se num < 0 então
+    Escreva("Negativo")
+  Senão
+    Escreva("Zero")
+Fim
+​
+## Calcular média de 3 notas
+Início
+  Leia n1, n2, n3
+  media ← (n1 + n2 + n3) / 3
+  Escreva("Média:", media)
+Fim
+​
+## Verificar se aluno foi aprovado (com média ≥ 5)
+Início
+  Leia nota1, nota2
+  media ← (nota1 + nota2) / 2
+  Se media ≥ 5 então
+    Escreva("Aprovado")
+  Senão
+    Escreva("Reprovado")
+Fim
+
+## Maior entre dois números
+Início
+  Leia a, b
+  Se a > b então
+    Escreva("Maior:", a)
+  Senão
+    Escreva("Maior:", b)
+Fim
+​
+## Mostrar os múltiplos de 3 até 30
+Início
+  i ← 1
+  Enquanto i ≤ 30
+    Se i % 3 = 0 então
+      Escreva(i)
+    i ← i + 1
+Fim
+​
+## Contagem regressiva de 10 até 1
+Início
+  i ← 10
+  Enquanto i ≥ 1
+    Escreva(i)
+    i ← i - 1
+Fim
